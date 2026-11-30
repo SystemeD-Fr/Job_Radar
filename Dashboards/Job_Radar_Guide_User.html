@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <!-- Fichier GÉNÉRÉ par outils/generer_guide_user.py à partir de Documentation/Job_Radar_Guide_User.txt : ne pas le modifier à la main, modifier le fichier texte puis relancer le script. -->
+<!-- Version du 30/11/2026 — Vocabulaire candidat : postes recherchés (intitulé complet du poste, domaine + fonction), mots à -->
 <!-- Version du 30/11/2026 — Espace candidat : une seule liste triée par score (plus de catégories par tranche de score). -->
 <!-- Version du 30/11/2026 — Espace candidat : bouton « ✏️ Modifier mes critères ». -->
 <!-- Version du 30/11/2026 — Demande de modification appliquée avant le prochain lancement, résumé des changements après « ✅ ». -->
@@ -376,7 +377,7 @@ a.lien{color:var(--cyan);}
 
 <p>Vous remplissez le formulaire <strong>« Job_Radar_Formulaire_Profil »</strong> une seule fois, à la création du profil. Ensuite, vous <strong>demandez vous-même vos modifications</strong> depuis votre espace candidat (voir <a href="#espace" class="lien">Étape 5</a>) : votre administrateur les relit puis les intègre.</p>
 <p>Le formulaire comporte 6 rubriques :</p>
-<ul class="lst"><li>1. Nom du profil de recherche</li><li>2. Départements</li><li>3. Intitulé du poste recherché</li><li>4. Fonctions recherchées</li><li>5. Exclusions</li><li>6. Secteurs d'activités</li></ul>
+<ul class="lst"><li>1. Nom du profil de recherche</li><li>2. Départements</li><li>3. Postes recherchés — intitulé du poste</li><li>4. Postes recherchés — fonction</li><li>5. Exclusions</li><li>6. Secteurs d'activités</li></ul>
 <div class="psub">1. NOM DU PROFIL</div>
 <p>Donnez un nom ou surnom en un seul mot, sans espace ni caractère spécial.</p>
 <div class="psub">2. DÉPARTEMENTS</div>
@@ -397,26 +398,26 @@ a.lien{color:var(--cyan);}
 <div class="psub">4. FONCTIONS</div>
 <p>Listez les fonctions à rechercher dans l'intitulé des offres.</p>
 <div class="tip tc"><div class="tl">💡 Une liste de fonctions proposée</div>Le formulaire propose une liste de fonctions (Adjoint, Analyst, Chargé, Chef de projet, Consultant, Directeur, Gestionnaire, Ingénieur, Manager, Responsable…) : effacez celles qui ne vous conviennent pas et ajoutez les vôtres.</div>
-<p>Votre administrateur <strong>assisté de l'IA</strong> prépare vos <strong>filtres de recherche</strong>, en s'appuyant sur les intitulés de vraies offres publiées en France. Job Radar sélectionne les offres d'après leur <strong>titre</strong>, avec trois types de filtres, que vous retrouvez dans votre rapport et dans votre espace candidat :</p>
+<p>Votre administrateur <strong>assisté de l'IA</strong> prépare vos <strong>postes recherchés</strong>, en s'appuyant sur les intitulés de vraies offres publiées en France. Job Radar sélectionne les offres d'après leur <strong>titre</strong>, de deux façons, que vous retrouvez dans votre rapport et dans votre espace candidat :</p>
 <div class="cvb">
-  <div class="cvbh"><div class="cvbt">Filtre Intitulé</div><span class="cvbb2 bi">Requête directe</span></div>
-  <div class="cvbd"><div class="cvbdesc">Une liste restreinte et stricte d'intitulés : l'offre est retenue si son titre contient l'intitulé. Dans votre espace candidat, ce filtre s'appelle « Intitulés recherchés ».</div><div class="cvbex"><strong>Filtre Intitulé :</strong> Data Analyst · Chef de projet data · Consultant BI</div></div>
+  <div class="cvbh"><div class="cvbt">Postes recherchés</div><span class="cvbb2 bi">Intitulé complet du poste</span></div>
+  <div class="cvbd"><div class="cvbdesc">Une liste courte et précise d'intitulés : l'offre est retenue si son titre contient l'intitulé.</div><div class="cvbex"><strong>Intitulés complets du poste :</strong> Data Analyst · Chef de projet data · Consultant BI</div></div>
 </div>
 <div class="cvb">
-  <div class="cvbh"><div class="cvbt">Filtres Domaine + Fonction</div><span class="cvbb2 bi">Requête matricielle</span></div>
-  <div class="cvbd"><div class="cvbdesc">Pour couvrir les combinaisons sans tout saisir. Job Radar collecte les offres dont le titre contient au moins une ligne du <strong>Filtre Domaine</strong>, puis ne conserve que celles dont le titre contient aussi au moins une ligne du <strong>Filtre Fonction</strong>. Les offres qui ne passent pas le filtre Fonction ne sont pas analysées par l'IA mais restent visibles dans votre rapport.</div><div class="cvbex"><strong>Filtre Domaine :</strong> Data · Business Intelligence · BI
-<strong>Filtre Fonction :</strong> Analyst · Chef de projet · Consultant · Manager
+  <div class="cvbh"><div class="cvbt">Postes recherchés</div><span class="cvbb2 bi">Domaine + Fonction = intitulé du poste</span></div>
+  <div class="cvbd"><div class="cvbdesc">Pour couvrir toutes les combinaisons sans tout saisir : <strong>Job Radar combine chaque domaine avec chaque fonction</strong>. Il collecte les offres dont le titre contient un de vos <strong>domaines</strong>, puis ne garde que celles dont le titre contient aussi une de vos <strong>fonctions</strong>. Les offres sans fonction recherchée dans le titre ne sont pas analysées par l'IA mais restent visibles dans votre rapport.</div><div class="cvbex"><strong>Domaines :</strong> Data · Business Intelligence · BI
+<strong>Fonctions :</strong> Analyst · Chef de projet · Consultant · Manager
 
 <em>→ retenues :</em> Data Analyst, Data Manager, BI Consultant, Chef de projet BI…
 <em>→ écartées :</em> Data Engineer, Data Scientist (aucune fonction de la liste)</div></div>
 </div>
 <div class="psub">5. EXCLUSIONS</div>
-<p><strong>Black List</strong> — un mot ou une expression par ligne. Toute offre dont le titre contient l'un de ces termes est écartée <strong>avant</strong> l'analyse IA ; elle reste visible dans la section « 🚫 Offres exclues par la Blacklist » de votre rapport.</p>
+<p><strong>Mots à exclure</strong> — un mot ou une expression par ligne. Toute offre dont le titre contient l'un de ces termes est écartée <strong>avant</strong> l'analyse IA ; elle reste visible dans la section « 🚫 Offres écartées par les mots à exclure » de votre rapport.</p>
 <div class="cg">
   <div class="card"><h4>🚫  Postes à exclure</h4><p>Sales lead · Business Development · Développement commercial · Directeur commercial</p></div>
-  <div class="card"><h4>🔍  Au premier lancement</h4><p>Votre administrateur voit les intitulés trouvés avant les analyses et peut compléter votre Black List pour écarter d'emblée les postes hors sujet.</p></div>
+  <div class="card"><h4>🔍  Au premier lancement</h4><p>Votre administrateur voit les intitulés trouvés avant les analyses et peut compléter vos mots à exclure pour écarter d'emblée les postes hors sujet.</p></div>
 </div>
-<div class="tip tp"><div class="tl">🧠  Comment Job Radar compare les mots de la Blacklist</div><ul><li>Majuscules, accents et apostrophes (’ ou ') sont ignorés : une seule écriture suffit.</li><li>Une expression de plusieurs mots écarte les titres où ces mots se suivent dans le même ordre, <strong>chacun au début d'un mot</strong> du titre : « Chargé d'affaire » écarte aussi « Chargé(e) d'affaires ».</li><li>Un mot de 3 lettres au plus est cherché comme mot entier. Les autres signes de ponctuation comptent : « BAC+2 » n'écarte pas « BAC 2 ».</li><li>Pensez toujours aux traductions (FR et EN).</li></ul></div>
+<div class="tip tp"><div class="tl">🧠  Comment Job Radar compare les mots à exclure</div><ul><li>Majuscules, accents et apostrophes (’ ou ') sont ignorés : une seule écriture suffit.</li><li>Une expression de plusieurs mots écarte les titres où ces mots se suivent dans le même ordre, <strong>chacun au début d'un mot</strong> du titre : « Chargé d'affaire » écarte aussi « Chargé(e) d'affaires ».</li><li>Un mot de 3 lettres au plus est cherché comme mot entier. Les autres signes de ponctuation comptent : « BAC+2 » n'écarte pas « BAC 2 ».</li><li>Pensez toujours aux traductions (FR et EN).</li></ul></div>
 <p><strong>Autres exclusions</strong> — deux cases à cocher, facultatives. Chaque case écarte les offres taguées sur ces types de contrat :</p>
 <div class="cg">
   <div class="card"><h4>☐ Stage et alternance</h4><p>Alternance, apprentissage, contrat pro, stage, stagiaire, internship, trainee…</p></div>
@@ -527,14 +528,14 @@ Bureautique : Excel VBA, Google Workspace, PowerPoint avancé</div><div class="t
 <table class="sections-rapport">
   <thead><tr><th>Section</th><th>Contenu</th></tr></thead>
   <tbody>
-    <tr><td>🧑‍💼 Offres non retenues par la Fonction</td><td>Titre contenant un Domaine mais aucune de vos Fonctions.</td></tr>
-    <tr><td>🚫 Offres exclues par la Blacklist</td><td>Avec le mot de la liste noire qui a écarté chaque offre.</td></tr>
+    <tr><td>🧑‍💼 Offres écartées car fonction recherchée absente du titre</td><td>Titre contenant un de vos domaines mais aucune de vos fonctions.</td></tr>
+    <tr><td>🚫 Offres écartées par les mots à exclure</td><td>Avec le mot exclu qui a écarté chaque offre.</td></tr>
     <tr><td>🏭 Offres hors Secteurs recherchés</td><td>Entreprise d'un secteur que vous avez choisi d'éviter (colonne Secteur).</td></tr>
     <tr><td>🎓 Offres de Stage / Alternance</td><td>Contrat de stage ou d'alternance indiqué par la plateforme, ou mot de la liste « Stage et alternance » dans le titre (colonne Motif).</td></tr>
     <tr><td>🌱 Offres de Débutants</td><td>Offre pour débutant : mot de la liste « Débutant » dans le titre (colonne Motif).</td></tr>
     <tr><td>🔁 Offres en Doublon</td><td>Même offre trouvée sur plusieurs plateformes, publiée deux fois sur le même site, ou publiée dans plus de 5 villes : elle n'est analysée qu'une fois (la première trouvée) ; les autres villes sont citées sur sa fiche (« Aussi publiée à … ») et listées ici avec leur lieu. La colonne « Doublon de » donne l'ID de l'offre conservée.</td></tr>
     <tr><td>⌛ Offres expirées</td><td>Offre retirée du site avant son analyse.</td></tr>
-    <tr><td>⚙️ Configuration du profil</td><td>Dernière section du rapport : vos mots-clés (ceux qui ont trouvé des offres ✅ et ceux restés <strong>sans correspondance</strong> ⚠️), votre liste noire, vos autres exclusions et vos secteurs.</td></tr>
+    <tr><td>⚙️ Configuration du profil</td><td>Dernière section du rapport : vos postes recherchés (ceux qui ont trouvé des offres ✅ et ceux restés <strong>sans correspondance</strong> ⚠️), vos mots à exclure, vos autres exclusions et vos secteurs.</td></tr>
   </tbody>
 </table>
 <div class="psub">À quoi ressemble une fiche d'offre ?</div>
@@ -564,8 +565,7 @@ Bureautique : Excel VBA, Google Workspace, PowerPoint avancé</div><div class="t
         <span style="flex-basis:100%;">🏭 Activités des sociétés d'assurance (ou « Secteur non trouvé », ou « … (à confirmer) »)</span>
         <span>📍 Nanterre (92)</span>
         <span>📅 Publié le : 11/11/2026</span>
-        <span>🔑 Domaine : Data</span>
-        <span>🔑 Fonction : Analyst</span>
+        <span>🔑 « Analyst + Data »</span>
         <span>📡 France Travail</span>
       </div>
 
@@ -734,11 +734,11 @@ Bureautique : Excel VBA, Google Workspace, PowerPoint avancé</div><div class="t
 <div class="psub">Mes critères de recherche : demander une modification</div>
 <p>Le bouton <strong>📊 Mon tableau de bord</strong>, en haut de la page, ouvre les statistiques de votre profil (voir <a href="#tableau" class="lien">Étape 6</a>). La section <strong>⚙️ Mes critères de recherche</strong> affiche vos critères actuels : départements, intitulés recherchés, domaines, fonctions, mots à exclure, stages / alternances, offres pour débutants et secteurs à éviter.</p>
 <div class="plist">
-  <div class="pi"><div class="pinum" style="background:#22D3EE;">1</div><div class="pib"><h4>✏️ Modifier mes critères</h4><p>Modifiez les listes (5 départements, 20 intitulés et 20 domaines au maximum), cochez les exclusions, ajoutez un commentaire facultatif. Sous le champ <strong>Fonctions</strong>, dépliez <strong>➕ Fonctions proposées</strong> : un clic sur une fonction l'ajoute à votre liste (un second clic la retire) ; vous pouvez aussi en saisir une autre directement.</p><p style="margin-top:6px;"><strong>Secteurs d'activité</strong> : la demande propose tous les secteurs d'activité (nomenclature NAF de l'INSEE), rangés par section et division, avec le nombre d'offres trouvées entre parenthèses. Choisissez d'abord ce que vous cochez : <strong>les secteurs à éviter</strong> ou <strong>les secteurs recherchés</strong> (le plus court à cocher est proposé d'office) ; vos choix actuels sont déjà cochés. Cherchez un secteur par un mot ou son code (ex. : logiciel, 62.01), affichez seulement les secteurs de vos offres ou ceux cochés, et utilisez <strong>Tout cocher</strong> / <strong>Tout décocher</strong> (pendant une recherche, ces boutons ne touchent que les secteurs affichés). La case d'une section ou d'une division coche tous ses secteurs. Les offres des secteurs à éviter ne sont plus analysées. Les agences de recrutement restent grisées : elles sont toujours recherchées.</p></div></div>
+  <div class="pi"><div class="pinum" style="background:#22D3EE;">1</div><div class="pib"><h4>✏️ Modifier mes critères</h4><p>Modifiez les listes (5 départements, 20 intitulés complets et 20 domaines au maximum), cochez les exclusions, ajoutez un commentaire facultatif. Sous le champ <strong>Postes recherchés — fonction</strong>, dépliez <strong>➕ Fonctions proposées</strong> : un clic sur une fonction l'ajoute à votre liste (un second clic la retire) ; vous pouvez aussi en saisir une autre directement.</p><p style="margin-top:6px;"><strong>Secteurs d'activité</strong> : la demande propose tous les secteurs d'activité, rangés par grand secteur, avec le nombre d'offres trouvées entre parenthèses. Choisissez d'abord ce que vous cochez : <strong>les secteurs à éviter</strong> ou <strong>les secteurs recherchés</strong> (le plus court à cocher est proposé d'office) ; vos choix actuels sont déjà cochés. Cherchez un secteur par un mot ou son code (ex. : logiciel, 62.01), affichez seulement les secteurs de vos offres ou ceux cochés, et utilisez <strong>Tout cocher</strong> / <strong>Tout décocher</strong> (pendant une recherche, ces boutons ne touchent que les secteurs affichés). La case d'une section ou d'une division coche tous ses secteurs. Les offres des secteurs à éviter ne sont plus analysées. Les agences de recrutement restent grisées : elles sont toujours recherchées.</p></div></div>
   <div class="pi"><div class="pinum" style="background:#7C3AED;">2</div><div class="pib"><h4>Nouveau CV ?</h4><p>Complétez votre formulaire « Job_Radar_Formulaire_CV », envoyez-le par e-mail à votre administrateur et cochez « J'envoie un nouveau CV par e-mail à mon conseiller ».</p></div></div>
   <div class="pi"><div class="pinum" style="background:#047857;">3</div><div class="pib"><h4>Envoyer ma demande</h4><p>Une seule demande en attente à la fois : vous pouvez la modifier (elle remplace la précédente) ou l'annuler. Votre demande est <strong>appliquée avant le prochain lancement de Job Radar</strong> ; votre conseiller la reçoit et peut l'ajuster avant. L'espace affiche ensuite « ✅ Votre demande … a été intégrée le … » suivi d'un résumé de vos changements (par exemple « Domaines + data − marketing • Mots à exclure + vente »), ou « ❌ non retenue » avec le motif.</p></div></div>
 </div>
-<div class="tip tc"><div class="tl">🧹 Après un changement de mots-clés</div>Les offres trouvées par un mot-clé que vous avez retiré, ou écartées après coup par un mot ajouté à votre liste noire, disparaissent de votre espace si vous ne les avez pas encore traitées (« À traiter » sans note ; l'explication d'un avis « Pas pertinente » ne compte pas comme une note). Celles que vous suivez restent.</div>
+<div class="tip tc"><div class="tl">🧹 Après un changement de postes recherchés</div>Les offres trouvées par un poste que vous avez retiré, ou écartées après coup par un mot ajouté à vos mots à exclure, disparaissent de votre espace si vous ne les avez pas encore traitées (« À traiter » sans note ; l'explication d'un avis « Pas pertinente » ne compte pas comme une note). Celles que vous suivez restent.</div>
 <div class="tip tg"><div class="tl">🔒 Vos données</div><p>L'espace ne contient ni votre nom, ni votre adresse e-mail, ni votre CV : votre profil y est identifié par un <strong>code</strong>. L'analyse affichée ne cite aucun extrait de votre CV.</p>
 <p>Si votre accompagnement est financé par votre employeur, le cabinet peut lui transmettre un <strong>bilan mensuel chiffré</strong> : offres analysées, part des offres pertinentes, candidatures, entretiens, recrutements. Vous y êtes désigné par votre <strong>code</strong>, sans nom, ni intitulé d'offre, ni note, ni motif.</p>
 <p>À la <strong>fin de votre accompagnement</strong>, toutes vos données Job Radar sont effacées : espace candidat, page de tableau de bord, CV, critères, offres et rapports conservés par l'administrateur (les rapports reçus par e-mail restent dans votre messagerie). Pensez à <strong>télécharger vos offres</strong> (fichier CSV) avant.</p></div>
@@ -757,19 +757,19 @@ Bureautique : Excel VBA, Google Workspace, PowerPoint avancé</div><div class="t
 <p>Le bouton <strong>📊 Mon tableau de bord</strong> du rapport ouvre la page de statistiques de votre profil, mise à jour après chaque veille. Elle est identifiée par le code de votre profil, <strong>sans votre nom</strong>. Son titre rappelle la période couverte par les recherches.</p>
 <div class="psub">Le bloc « En bref »</div>
 <p>En haut de la page, <strong>En bref</strong> résume votre recherche : nombre d'offres retenues, offres dont le score atteint votre seuil, offres à analyser vous-même. Viennent ensuite quelques messages, affichés <strong>seulement quand ils ont quelque chose à dire</strong> :</p>
-<ul class="lst"><li><strong>🎯</strong> des offres au-dessus de votre seuil publiées ces 7 derniers jours (la meilleure est nommée) ;</li><li><strong>📉 / 📈</strong> la part des offres au-dessus du seuil baisse ou monte nettement (3 dernières semaines comparées aux 3 précédentes) ;</li><li><strong>🔑</strong> le mot-clé qui trouve le plus d'offres, et ceux qui n'en trouvent aucune ;</li><li><strong>📄</strong> la mission ou compétence la plus souvent demandée que votre CV ne démontre pas ;</li><li><strong>⚠️</strong> beaucoup de stages / alternances ou d'offres pour débutants parmi vos offres ;</li><li><strong>📌</strong> les offres de vos villes recherchées, si vous en avez.</li></ul>
+<ul class="lst"><li><strong>🎯</strong> des offres au-dessus de votre seuil publiées ces 7 derniers jours (la meilleure est nommée) ;</li><li><strong>📉 / 📈</strong> la part des offres au-dessus du seuil baisse ou monte nettement (3 dernières semaines comparées aux 3 précédentes) ;</li><li><strong>🔑</strong> le poste recherché qui trouve le plus d'offres, et ceux qui n'en trouvent aucune ;</li><li><strong>📄</strong> la mission ou compétence la plus souvent demandée que votre CV ne démontre pas ;</li><li><strong>⚠️</strong> beaucoup de stages / alternances ou d'offres pour débutants parmi vos offres ;</li><li><strong>📌</strong> les offres de vos villes recherchées, si vous en avez.</li></ul>
 <p>Le lien <strong>Voir</strong> d'un message ouvre directement la partie concernée de la page (par exemple, pour 🎯, la liste des offres récentes au-dessus du seuil).</p>
 <div class="psub">Mode d'emploi : chaque semaine ou deux</div>
 <div class="plist">
   <div class="pi"><div class="pinum" style="background:#22D3EE;">1</div><div class="pib"><h4>Lisez « En bref »</h4><p>En une minute, vous savez s'il y a de bonnes offres récentes (🎯 → <strong>Voir</strong>, puis suivez-les dans votre espace) et si la tendance se dégrade (📉).</p></div></div>
-  <div class="pi"><div class="pinum" style="background:#7C3AED;">2</div><div class="pib"><h4>Vérifiez vos mots-clés</h4><p>Section <strong>🔑 Pertinence des filtres</strong> : un mot-clé qui ne trouve aucune offre retenue est à remplacer ; un mot-clé qui ramène surtout des offres hors sujet est à préciser.</p></div></div>
-  <div class="pi"><div class="pinum" style="background:#DC2626;">3</div><div class="pib"><h4>Contrôlez ce qui a été écarté</h4><p>Section <strong>🔍 Contrôle des filtres</strong> : si un intitulé intéressant figure parmi les offres écartées (liste noire, filtre Fonction, secteur…), un filtre est trop strict.</p></div></div>
+  <div class="pi"><div class="pinum" style="background:#7C3AED;">2</div><div class="pib"><h4>Vérifiez vos postes recherchés</h4><p>Section <strong>🔑 Pertinence des filtres</strong> : un poste recherché qui ne trouve aucune offre retenue est à remplacer ; un poste qui ramène surtout des offres hors sujet est à préciser.</p></div></div>
+  <div class="pi"><div class="pinum" style="background:#DC2626;">3</div><div class="pib"><h4>Contrôlez ce qui a été écarté</h4><p>Section <strong>🔍 Contrôle des filtres</strong> : si un intitulé intéressant figure parmi les offres écartées (mots à exclure, fonction absente du titre, secteur…), un filtre est trop strict.</p></div></div>
   <div class="pi"><div class="pinum" style="background:#047857;">4</div><div class="pib"><h4>Renforcez votre CV IA</h4><p>Section <strong>🧠 Missions et compétences</strong> : les missions demandées que votre CV ne démontre pas ; un clic sur une barre montre, offre par offre, les points exacts à démontrer. Si vous les avez réellement exercées, ajoutez-les à votre formulaire CV : vos scores monteront.</p></div></div>
   <div class="pi"><div class="pinum" style="background:#F59E0B;">5</div><div class="pib"><h4>Ajustez vos critères</h4><p>Faites vos changements par une <strong>demande de modification</strong> depuis votre <a href="#espace" class="lien">espace candidat</a> ; ils s'appliquent aux recherches suivantes.</p></div></div>
 </div>
 <p>Astuce : le champ <strong>Offres publiées depuis le</strong> permet de ne regarder que les dernières semaines.</p>
 <div class="psub">Filtres du profil</div>
-<p>En tête de page, le champ <strong>Offres publiées depuis le</strong> (vide = toutes les offres depuis le lancement du radar), puis <strong>« Filtres du profil pour Analyse »</strong> (cliquez pour l'ouvrir) : mots-clés de recherche, régions / départements / villes et secteurs. Ces filtres s'appliquent à tous les tableaux et graphiques ; tout est coché par défaut.</p>
+<p>En tête de page, le champ <strong>Offres publiées depuis le</strong> (vide = toutes les offres depuis le lancement du radar), puis <strong>« Filtres du profil pour Analyse »</strong> (cliquez pour l'ouvrir) : postes recherchés, régions / départements / villes et secteurs. Ces filtres s'appliquent à tous les tableaux et graphiques ; tout est coché par défaut.</p>
 <div class="psub">Les sections de la page</div>
 <p>Chaque section s'ouvre d'un clic sur son titre. Sous chaque graphique, une courte légende explique comment le lire ; un clic sur une barre ou une part affiche les offres concernées.</p>
 <div class="cg">
@@ -777,8 +777,8 @@ Bureautique : Excel VBA, Google Workspace, PowerPoint avancé</div><div class="t
   <div class="card"><h4>🏢 Entreprises et secteurs</h4><p>Top 10 des entreprises qui recrutent le plus pour votre profil, et de celles dont les offres correspondent à votre CV (score ≥ seuil) ; secteurs de toutes les offres et des offres qui correspondent (clic sur un secteur = ses entreprises).</p></div>
   <div class="card"><h4>🗺️ Localisation</h4><p>Carte et histogramme des offres par ville et par département de votre zone de recherche.</p></div>
   <div class="card"><h4>📈 Détail et évolution des offres</h4><p><strong>Toutes les offres</strong> classées par score (cases « Score ≥ seuil seulement », « Offres à analyser manuellement » et, si vous avez des villes recherchées, « 📌 Villes recherchées seulement »), leur <strong>évolution par semaine</strong>, et la <strong>part des offres de stage / alternance</strong> semaine après semaine.</p></div>
-  <div class="card"><h4>🔑 Pertinence des filtres</h4><p>Les offres trouvées par chaque mot-clé, et les mots-clés qui n'ont trouvé <strong>aucune offre retenue</strong>.</p></div>
-  <div class="card"><h4>🔍 Contrôle des filtres</h4><p>Les offres écartées, regroupées par mot-clé ou par type de poste : mots-clés supprimés de la recherche, filtre Fonction, liste noire, stage / alternance, hors secteur. Un intitulé pertinent dans ces listes signale un filtre à ajuster.</p></div>
+  <div class="card"><h4>🔑 Pertinence des filtres</h4><p>Les offres trouvées par chaque poste recherché, et les postes qui n'ont trouvé <strong>aucune offre retenue</strong>.</p></div>
+  <div class="card"><h4>🔍 Contrôle des filtres</h4><p>Les offres écartées, regroupées par poste recherché ou par type de poste : postes retirés de votre recherche, fonction absente du titre, mots à exclure, stage / alternance, hors secteur. Un intitulé pertinent dans ces listes signale un filtre à ajuster.</p></div>
 </div>
 
 <!-- ═══════════════════════ ÉTAPE 7 ═══════════════════════ -->
@@ -792,15 +792,15 @@ Bureautique : Excel VBA, Google Workspace, PowerPoint avancé</div><div class="t
   </div>
 </div>
 
-<p>Les premiers résultats servent de calibration. Après 2 ou 3 veilles, regardez votre tableau de bord — notamment les sections <strong>« Contrôle des filtres »</strong> et <strong>« Missions et compétences »</strong> — et les mots-clés « sans correspondance » du rapport, puis ajustez vos critères avec une <strong>demande de modification</strong> depuis votre espace candidat. Vos avis 👍 / 👎 aident aussi votre coach à repérer les filtres à revoir.</p>
+<p>Les premiers résultats servent de calibration. Après 2 ou 3 veilles, regardez votre tableau de bord — notamment les sections <strong>« Contrôle des filtres »</strong> et <strong>« Missions et compétences »</strong> — et les postes recherchés « sans correspondance » du rapport, puis ajustez vos critères avec <strong>✏️ Modifier mes critères</strong> depuis votre espace candidat. Vos avis 👎 aident aussi votre coach à repérer les filtres à revoir.</p>
 <div class="og">
   <div class="oc of">
     <div class="ot">📭 Trop peu d'offres recommandées</div>
-    <ul class="ol"><li>Ajoutez des intitulés synonymes, abréviations et traductions</li><li>Ajoutez des domaines et des fonctions pour couvrir plus de combinaisons</li><li>Élargissez la zone géographique (5 départements au maximum)</li><li>Vérifiez que la Black List ne bloque pas de bonnes offres</li><li>Enrichissez votre CV IA (lignes « Non démontré », section « Missions et compétences » du tableau de bord)</li></ul>
+    <ul class="ol"><li>Ajoutez des intitulés synonymes, abréviations et traductions</li><li>Ajoutez des domaines et des fonctions pour couvrir plus de combinaisons</li><li>Élargissez la zone géographique (5 départements au maximum)</li><li>Vérifiez que vos mots à exclure ne bloquent pas de bonnes offres</li><li>Enrichissez votre CV IA (lignes « Non démontré », section « Missions et compétences » du tableau de bord)</li></ul>
   </div>
   <div class="oc om">
     <div class="ot">📬 Trop d'offres non pertinentes</div>
-    <ul class="ol"><li>Ajoutez des termes à la Black List</li><li>Retirez les mots-clés peu pertinents (graphique « Pertinence des mots-clés »)</li><li>Réduisez la liste des fonctions</li><li>Cochez les exclusions stage / alternance ou débutants</li><li>Cochez les secteurs d'activité à éviter dans votre demande de modification</li></ul>
+    <ul class="ol"><li>Ajoutez des mots à exclure</li><li>Retirez les postes recherchés peu pertinents (graphique « Offres trouvées par chaque poste recherché »)</li><li>Réduisez la liste des fonctions</li><li>Cochez les exclusions stage / alternance ou débutants</li><li>Cochez les secteurs d'activité à éviter dans votre demande de modification</li></ul>
   </div>
 </div>
 <div class="psub">Questions à se poser sur les scores</div>
@@ -810,15 +810,15 @@ Bureautique : Excel VBA, Google Workspace, PowerPoint avancé</div><div class="t
     <tr><td>Missions toujours basses (ex : 25/50)</td><td>Section EXPÉRIENCES trop vague (intitulés de poste sans description)</td><td>Ajoutez des verbes d'action précis et des livrables concrets</td></tr>
     <tr><td>Compétences basses malgré de bons outils</td><td>Vos termes ne correspondent pas à ceux des offres</td><td>Citez nommément vos outils et méthodes dans COMPÉTENCES CLÉS et OUTILS</td></tr>
     <tr><td>Séniorité jamais en phase avec l'expérience requise</td><td>Vous ciblez des postes au-dessus ou en dessous de votre niveau</td><td>Valorisez votre potentiel dans la section PROFIL ou ajustez votre cible</td></tr>
-    <tr><td>Bonnes offres bloquées en Black List</td><td>Un terme de la Black List est trop générique</td><td>Retirez ou précisez le terme concerné</td></tr>
-    <tr><td>Beaucoup d'offres « non filtrées sur la Fonction »</td><td>Liste de fonctions trop courte</td><td>Ajoutez les fonctions qui reviennent dans les titres pertinents</td></tr>
-    <tr><td>Mot-clé « sans correspondance » semaine après semaine</td><td>Intitulé peu utilisé par les recruteurs</td><td>Remplacez-le par les termes réels des offres</td></tr>
+    <tr><td>Bonnes offres bloquées par les mots à exclure</td><td>Un mot à exclure est trop générique</td><td>Retirez ou précisez le terme concerné</td></tr>
+    <tr><td>Beaucoup d'offres « écartées car fonction recherchée absente du titre »</td><td>Liste de fonctions trop courte</td><td>Ajoutez les fonctions qui reviennent dans les titres pertinents</td></tr>
+    <tr><td>Poste recherché « sans correspondance » semaine après semaine</td><td>Intitulé peu utilisé par les recruteurs</td><td>Remplacez-le par les termes réels des offres</td></tr>
   </tbody>
 </table>
 <div class="psub">Les 4 erreurs les plus fréquentes</div>
 <div class="erreurs">
   <div class="erreur"><div class="erreur-icone">❌</div><div><div class="erreur-titre">Copier-coller son CV Word dans les sections</div><div class="erreur-texte">Le CV Word est optimisé pour un humain, pas pour une IA. Reformulez avec des verbes d'action, des listes claires et les termes exacts des offres cibles.</div></div></div>
-  <div class="erreur"><div class="erreur-icone">❌</div><div><div class="erreur-titre">Utiliser des mots-clés de recherche trop vagues</div><div class="erreur-texte">"Analyst" seul ramène des centaines de résultats hors sujet. Préférez "Data Analyst", "Chef de projet SI", "Responsable reporting finance" — ou combinez Domaine + Fonction.</div></div></div>
+  <div class="erreur"><div class="erreur-icone">❌</div><div><div class="erreur-titre">Rechercher des postes trop vagues</div><div class="erreur-texte">"Analyst" seul ramène des centaines de résultats hors sujet. Préférez "Data Analyst", "Chef de projet SI", "Responsable reporting finance" — ou combinez un domaine et une fonction.</div></div></div>
   <div class="erreur"><div class="erreur-icone">❌</div><div><div class="erreur-titre">Ne regarder que les fiches vertes</div><div class="erreur-texte">Une bonne opportunité peut avoir un score de 62 parce que l'offre est mal rédigée ou que votre CV IA omet un élément. Les lignes « Non démontré dans le CV » et la recommandation vous le diront.</div></div></div>
   <div class="erreur"><div class="erreur-icone">❌</div><div><div class="erreur-titre">Ne pas tenir son espace candidat à jour</div><div class="erreur-texte">Les statuts et motifs alimentent vos indicateurs et la ligne « À relancer » vous rappelle les relances. Quelques secondes par offre suffisent.</div></div></div>
 </div>
