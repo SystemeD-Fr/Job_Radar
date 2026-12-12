@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <!-- Fichier GÉNÉRÉ par outils/generer_guide_user.py à partir de Documentation/Job_Radar_Guide_User.txt : ne pas le modifier à la main, modifier le fichier texte puis relancer le script. -->
+<!-- Version du 12/12/2026 — « Ajouter un nouveau poste à rechercher » : toutes les fonctions proposées, plusieurs d'un coup. -->
 <!-- Version du 12/12/2026 — Détail d'une offre : « 👎 Pas pertinente » supprimé ; « Offre retirée du site ou clôturée ? Cliquez ici » sous le lien ; encadré « Réglez votre radar » pour toutes les offres. -->
 <!-- Version du 12/12/2026 — Graphiques : offres d'agence comptées pour le client (entreprise, secteur) quand il est connu. -->
 <!-- Version du 12/12/2026 — Pastille « 🌱 Débutant accepté » (rapport et espace candidat) : offre signalée, pas écartée. -->
@@ -484,7 +485,7 @@ a.lien{color:var(--cyan);}
   <div class="card"><h4>🚫  Postes à exclure</h4><p>Sales lead · Business Development · Développement commercial · Directeur commercial</p></div>
   <div class="card"><h4>🔍  Au premier lancement</h4><p>Votre administrateur voit les intitulés trouvés avant les analyses et peut compléter vos mots à exclure pour écarter d'emblée les postes hors sujet.</p></div>
 </div>
-<div class="tip tp"><div class="tl">🧠  Comment Job Radar compare les mots à exclure</div><ul><li>Majuscules, accents et apostrophes (’ ou ') sont ignorés : une seule écriture suffit.</li><li>Une expression de plusieurs mots écarte les titres où ces mots se suivent dans le même ordre, <strong>chacun au début d'un mot</strong> du titre : « Chargé d'affaire » écarte aussi « Chargé(e) d'affaires ».</li><li>Un mot de 3 lettres au plus est cherché comme mot entier. Les autres signes de ponctuation comptent : « BAC+2 » n'écarte pas « BAC 2 ».</li><li>Pensez toujours aux traductions (FR et EN).</li></ul></div>
+<div class="tip tp"><div class="tl">🧠  Comment Job Radar compare les mots à exclure</div><ul><li>Majuscules, accents et apostrophes (’ ou ') sont ignorés : une seule écriture suffit.</li><li>Un mot seul n'écarte que le <strong>mot entier</strong>, avec son pluriel ou son féminin : « Apprenti » écarte « Apprentie » et « Apprentis », mais pas « Apprenticeship » ; « Intern » n'écarte pas « International ». Pour écarter tous les mots qui <strong>commencent</strong> ainsi, ajoutez une étoile : « Handi* » écarte « Handicap ».</li><li>Une expression de plusieurs mots écarte les titres où ces mots se suivent dans le même ordre, <strong>chacun au début d'un mot</strong> du titre : « Chargé d'affaire » écarte aussi « Chargé(e) d'affaires ».</li><li>Un mot de 3 lettres au plus est cherché comme mot entier. Les autres signes de ponctuation comptent : « BAC+2 » n'écarte pas « BAC 2 ».</li><li>Pensez toujours aux traductions (FR et EN).</li></ul></div>
 <p><strong>Autres exclusions</strong> — deux cases à cocher, facultatives. Chaque case écarte les offres taguées sur ces types de contrat :</p>
 <div class="cg">
   <div class="card"><h4>☐ Stage et alternance</h4><p>Alternance, apprentissage, contrat pro, stage, stagiaire, internship, trainee…</p></div>
